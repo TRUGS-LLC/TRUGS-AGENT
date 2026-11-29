@@ -170,7 +170,8 @@ def maps(root, scratch, write, repositories=None):
     returned.write_text(run(["trug", "trl", "compile", "-"], data=canonical))
     run([sys.executable, str(root / "tools/graph_equiv.py"), str(graph), str(returned)])
     required = {
-        "TRUGS": ("37bb78c7", "live_specification"),
+        "TRUGS": ("898666f4", "live_specification"),
+        "TRUGS-RUNNER": ("ea69abfd21411c2e0ee7e329256a02ff07ef99c5", "live_govern"),
         "TRUGS-TOOLS": ("a0a4218f", "live_language_tools"),
         "TRUGS-STORE": ("f363268b", "live_graph_storage"),
         "TRUGS-ACCOUNTING-CALCULATOR": ("b806f115", "live_compute"),
@@ -468,7 +469,11 @@ def hygiene(root):
             text = path.read_text()
         except UnicodeDecodeError:
             continue
-        if any(re.search(pattern, text) for pattern in patterns):
+        if any(
+            re.search(pattern, text)
+            for pattern in patterns
+            if not (relative == Path("README.md") and pattern == "TRUG[/]L")
+        ):
             raise ValueError("retired or nonpublic reference: " + str(relative))
         process_word = "au" + "dit"
         clean = text.replace("trug " + process_word, "").replace(

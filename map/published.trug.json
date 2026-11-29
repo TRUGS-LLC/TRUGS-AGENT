@@ -124,6 +124,37 @@
       "dimension": "system"
     },
     {
+      "id": "runner",
+      "type": "RESOURCE",
+      "properties": {},
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "live_govern",
+      "type": "DATA",
+      "properties": {},
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_DATA",
+      "dimension": "system"
+    },
+    {
+      "id": "op-5",
+      "type": "TRANSFORM",
+      "properties": {
+        "operation": "READ",
+        "verb_subcategory": "move",
+        "preceded_by_blank_line": true
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_TRANSFORM",
+      "dimension": "system"
+    },
+    {
       "id": "calculator",
       "type": "RESOURCE",
       "properties": {},
@@ -142,7 +173,7 @@
       "dimension": "system"
     },
     {
-      "id": "op-5",
+      "id": "op-6",
       "type": "TRANSFORM",
       "properties": {
         "operation": "READ",
@@ -173,7 +204,7 @@
       "dimension": "system"
     },
     {
-      "id": "op-6",
+      "id": "op-7",
       "type": "TRANSFORM",
       "properties": {
         "operation": "READ",
@@ -204,7 +235,7 @@
       "dimension": "system"
     },
     {
-      "id": "op-7",
+      "id": "op-8",
       "type": "TRANSFORM",
       "properties": {
         "operation": "READ",
@@ -235,7 +266,7 @@
       "dimension": "system"
     },
     {
-      "id": "op-8",
+      "id": "op-9",
       "type": "TRANSFORM",
       "properties": {
         "operation": "READ",
@@ -266,7 +297,7 @@
       "dimension": "system"
     },
     {
-      "id": "op-9",
+      "id": "op-10",
       "type": "TRANSFORM",
       "properties": {
         "operation": "READ",
@@ -297,7 +328,7 @@
       "dimension": "system"
     },
     {
-      "id": "op-10",
+      "id": "op-11",
       "type": "TRANSFORM",
       "properties": {
         "operation": "READ",
@@ -344,24 +375,27 @@
         "store",
         "live_graph_storage",
         "op-4",
+        "runner",
+        "live_govern",
+        "op-5",
         "calculator",
         "live_compute",
-        "op-5",
+        "op-6",
         "site",
         "live_specification_site",
-        "op-6",
+        "op-7",
         "web",
         "live_describe",
-        "op-7",
+        "op-8",
         "viewer",
         "demonstration",
-        "op-8",
+        "op-9",
         "trl",
         "coming_language",
-        "op-9",
+        "op-10",
         "law",
         "coming_law",
-        "op-10",
+        "op-11",
         "agent_kit",
         "live_onboarding"
       ],
@@ -472,7 +506,7 @@
     },
     {
       "from_id": "op-4",
-      "to_id": "calculator",
+      "to_id": "runner",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -482,7 +516,7 @@
     },
     {
       "from_id": "op-4",
-      "to_id": "live_compute",
+      "to_id": "live_govern",
       "relation": "SUBJECT_TO",
       "properties": {
         "np_shape": {
@@ -502,7 +536,7 @@
     },
     {
       "from_id": "op-5",
-      "to_id": "site",
+      "to_id": "calculator",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -512,7 +546,7 @@
     },
     {
       "from_id": "op-5",
-      "to_id": "live_specification_site",
+      "to_id": "live_compute",
       "relation": "SUBJECT_TO",
       "properties": {
         "np_shape": {
@@ -532,7 +566,7 @@
     },
     {
       "from_id": "op-6",
-      "to_id": "web",
+      "to_id": "site",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -542,7 +576,7 @@
     },
     {
       "from_id": "op-6",
-      "to_id": "live_describe",
+      "to_id": "live_specification_site",
       "relation": "SUBJECT_TO",
       "properties": {
         "np_shape": {
@@ -562,7 +596,7 @@
     },
     {
       "from_id": "op-7",
-      "to_id": "viewer",
+      "to_id": "web",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -572,7 +606,7 @@
     },
     {
       "from_id": "op-7",
-      "to_id": "demonstration",
+      "to_id": "live_describe",
       "relation": "SUBJECT_TO",
       "properties": {
         "np_shape": {
@@ -592,7 +626,7 @@
     },
     {
       "from_id": "op-8",
-      "to_id": "trl",
+      "to_id": "viewer",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -602,7 +636,7 @@
     },
     {
       "from_id": "op-8",
-      "to_id": "coming_language",
+      "to_id": "demonstration",
       "relation": "SUBJECT_TO",
       "properties": {
         "np_shape": {
@@ -622,7 +656,7 @@
     },
     {
       "from_id": "op-9",
-      "to_id": "law",
+      "to_id": "trl",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -632,7 +666,7 @@
     },
     {
       "from_id": "op-9",
-      "to_id": "coming_law",
+      "to_id": "coming_language",
       "relation": "SUBJECT_TO",
       "properties": {
         "np_shape": {
@@ -652,7 +686,7 @@
     },
     {
       "from_id": "op-10",
-      "to_id": "agent_kit",
+      "to_id": "law",
       "relation": "ACTS_ON",
       "properties": {
         "np_shape": {
@@ -662,6 +696,36 @@
     },
     {
       "from_id": "op-10",
+      "to_id": "coming_law",
+      "relation": "SUBJECT_TO",
+      "properties": {
+        "np_shape": {
+          "noun_type": "DATA"
+        }
+      }
+    },
+    {
+      "from_id": "reader",
+      "to_id": "op-11",
+      "relation": "SHALL",
+      "properties": {
+        "np_shape": {
+          "noun_type": "AGENT"
+        }
+      }
+    },
+    {
+      "from_id": "op-11",
+      "to_id": "agent_kit",
+      "relation": "ACTS_ON",
+      "properties": {
+        "np_shape": {
+          "noun_type": "RESOURCE"
+        }
+      }
+    },
+    {
+      "from_id": "op-11",
       "to_id": "live_onboarding",
       "relation": "SUBJECT_TO",
       "properties": {
