@@ -4,6 +4,8 @@ AGENT reader SHALL READ RESOURCE tools SUBJECT_TO DATA live_language_tools.
 
 AGENT reader SHALL READ RESOURCE store SUBJECT_TO DATA live_graph_storage.
 
+AGENT reader SHALL READ RESOURCE runner SUBJECT_TO DATA live_govern.
+
 AGENT reader SHALL READ RESOURCE calculator SUBJECT_TO DATA live_compute.
 
 AGENT reader SHALL READ RESOURCE site SUBJECT_TO DATA live_specification_site.

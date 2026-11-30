@@ -16,8 +16,8 @@
         "path": ".",
         "name": ".",
         "kind": "folder",
-        "size": 252695,
-        "sha256": "02b4ae7bba4409c35b4f3ce4082edd8439ad747b019dcdab32fc87a15e7dfd30",
+        "size": 273276,
+        "sha256": "1e51c420ccb1015410f69ab0449b1a548a7c2e617ebeb499c072246b8be1eeb3",
         "unread": [
           {
             "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -466,8 +466,8 @@
         "path": "README.md",
         "name": "README.md",
         "kind": "md",
-        "size": 4080,
-        "sha256": "caeb450924a63ccf31a1821af081b64a7d69c13f446c934428d4f91b95ce37aa",
+        "size": 22521,
+        "sha256": "019df123a392ace89bda8aef24ee1eb157b4df0e24b11a7c7ddc620bd5606832",
         "title": "TRUGS onboarding kit"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
@@ -498,8 +498,8 @@
         "path": "eval",
         "name": "eval",
         "kind": "folder",
-        "size": 2574,
-        "sha256": "a00634376c403106fbeea2793a283e22e22e8d2413e1bd181b44d90d38a50b5d"
+        "size": 2584,
+        "sha256": "c371a528a6cba6687ef395cba7624e5a5233e4fdcaa891c21e19f26c27dfba29"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
       "contains": [
@@ -532,8 +532,8 @@
         "path": "eval/items.json",
         "name": "eval/items.json",
         "kind": "json",
-        "size": 1909,
-        "sha256": "73444ee9c797c8f144d7da38ec34990aafc3081bb32b8497cbc4a6e17b60dd2d"
+        "size": 1919,
+        "sha256": "d5cbcb1e71eb321b06e31195744401c05fe8d09bd97800432efce305144c69b0"
       },
       "parent_id": "module_1bbd174404efbce95f1af489ef93f4aa0f4d55718f24c3504682216afa7b7fb1",
       "contains": [],
@@ -2098,8 +2098,8 @@
         "path": "map",
         "name": "map",
         "kind": "folder",
-        "size": 21374,
-        "sha256": "214529eb4aa4f81449a3646494056d7c5156485931afe82132ba14978a48a330"
+        "size": 23308,
+        "sha256": "eb79eebd6b0da888befe04b9b1d264a14aedf4e346a9337c3e931424a1fbe044"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
       "contains": [
@@ -2118,8 +2118,8 @@
         "path": "map/README.md",
         "name": "map/README.md",
         "kind": "md",
-        "size": 3584,
-        "sha256": "61b7dac90bade33b9f105178ae0a90045c9d37c698d718f84d79b96b2da4ec37",
+        "size": 3790,
+        "sha256": "e6c1684a6f7037fb45f1dd1a1a9acd867aa40baff162d4a77d24a1e92612b2dc",
         "title": "Published repository map"
       },
       "parent_id": "module_60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8",
@@ -2134,8 +2134,8 @@
         "path": "map/published.trl",
         "name": "map/published.trl",
         "kind": "trl",
-        "size": 738,
-        "sha256": "f4561cf50cfd89ce02f00ff941f4a9d0dc561e09c53e61a63eafcce9958d368e"
+        "size": 808,
+        "sha256": "10a4cd79bb226917dd87b84fc828b3f2925146c517fd8e6594cd52dde8ef7406"
       },
       "parent_id": "module_60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8",
       "contains": [],
@@ -2149,8 +2149,8 @@
         "path": "map/published.trug.json",
         "name": "map/published.trug.json",
         "kind": "json",
-        "size": 14106,
-        "sha256": "7bf3e777b42858266addc3c6f244a8c4ffa6716703d8dc11c5546c528aef9412"
+        "size": 15442,
+        "sha256": "b0e54be0ae5e4e6f1e5b65c7ed036ce6c32228de26c49746484be75dcef9c380"
       },
       "parent_id": "module_60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8",
       "contains": [],
@@ -2164,8 +2164,8 @@
         "path": "map/repositories.json",
         "name": "map/repositories.json",
         "kind": "json",
-        "size": 2946,
-        "sha256": "1ab77ddb9cc2759b4190d8076dae906ad454c08d84b8d144a41d4b4a1e1eb09f"
+        "size": 3268,
+        "sha256": "bff208362ca430a8b99d3d2e4cf512edf2b2c0af96b48dadc5a7324457618778"
       },
       "parent_id": "module_60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8",
       "contains": [],
@@ -2179,8 +2179,8 @@
         "path": "tools",
         "name": "tools",
         "kind": "folder",
-        "size": 41469,
-        "sha256": "4d1fe102c4ffab179345f327177d7ec3d06d5ce1f1ccf5d07c7f5f933b30177d"
+        "size": 41665,
+        "sha256": "999398047023900ba215d0572b6a0eba776dc49bef4ab2f19c8dae95609259f2"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
       "contains": [
@@ -2245,8 +2245,8 @@
         "path": "tools/kit_parts.py",
         "name": "tools/kit_parts.py",
         "kind": "py",
-        "size": 18802,
-        "sha256": "28abc69368e030d918e7c8757032cb6913de039d1c4df37f944b765ade5bb956"
+        "size": 18998,
+        "sha256": "44576b7023c63bd0184c50ca4b19c1db94dc2dbc9a8817938da85630e1e86031"
       },
       "parent_id": "module_f9d35d43770d39092a663e665e82ae1d84a9e0da3d0d10c407acada6a40cd281",
       "contains": [],
@@ -2295,6 +2295,17 @@
       "type": "RESOURCE",
       "properties": {
         "address": "https://github.com/TRUGS-LLC/TRUGS-SITE"
+      },
+      "parent_id": null,
+      "contains": [],
+      "metric_level": "BASE_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "resource_298561595abe871824c717c7486e32722b871be9c71f74c322d4fe8982476b5a",
+      "type": "RESOURCE",
+      "properties": {
+        "address": "https://pypi.org/project/trugs-agent/2.0.0/"
       },
       "parent_id": null,
       "contains": [],
@@ -2394,17 +2405,6 @@
       "type": "RESOURCE",
       "properties": {
         "address": "https://github.com/TRUGS-LLC/TRUGS-RUNNER"
-      },
-      "parent_id": null,
-      "contains": [],
-      "metric_level": "BASE_RESOURCE",
-      "dimension": "system"
-    },
-    {
-      "id": "resource_5b61a36413771a98c3b15d86534da21ea706aa2c3c70846b835b4427925b552a",
-      "type": "RESOURCE",
-      "properties": {
-        "address": "https://github.com/TRUGS-LLC/TRUGS-LAW"
       },
       "parent_id": null,
       "contains": [],
@@ -2544,17 +2544,6 @@
       "dimension": "system"
     },
     {
-      "id": "resource_b618e479737b21695cc0cf8f2e3b2a92be7cc6bc9a997186aa084e46a14c9c51",
-      "type": "RESOURCE",
-      "properties": {
-        "address": "https://github.com/TRUGS-LLC/TRUGS-TRL"
-      },
-      "parent_id": null,
-      "contains": [],
-      "metric_level": "BASE_RESOURCE",
-      "dimension": "system"
-    },
-    {
       "id": "resource_b9fd28e0e0b9c3e21f6605b406e4ebec5dcfb006a3050a2191ec9ac70ea1fc68",
       "type": "RESOURCE",
       "properties": {
@@ -2603,6 +2592,17 @@
       "type": "RESOURCE",
       "properties": {
         "address": "https://github.com/TRUGS-LLC/TRUGS-AGENT/tree/main/examples/map-a-folder"
+      },
+      "parent_id": null,
+      "contains": [],
+      "metric_level": "BASE_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "resource_de7cca51ef4d81b81e59b2b485b8fa64680ed75ea1fe132c0920c74e343e69bc",
+      "type": "RESOURCE",
+      "properties": {
+        "address": "https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/main/README.md"
       },
       "parent_id": null,
       "contains": [],
@@ -2882,11 +2882,6 @@
     },
     {
       "from_id": "file_8eaf7b66fd4e793f0cd316368ace068b044a4e73647fe9c140d4e59319cb2194",
-      "to_id": "resource_5b61a36413771a98c3b15d86534da21ea706aa2c3c70846b835b4427925b552a",
-      "relation": "REFERENCES"
-    },
-    {
-      "from_id": "file_8eaf7b66fd4e793f0cd316368ace068b044a4e73647fe9c140d4e59319cb2194",
       "to_id": "resource_622a45a7611ac02c14cbd475aa6098e77525e4732ddc19e3935df90e0428d932",
       "relation": "REFERENCES"
     },
@@ -2912,17 +2907,17 @@
     },
     {
       "from_id": "file_8eaf7b66fd4e793f0cd316368ace068b044a4e73647fe9c140d4e59319cb2194",
-      "to_id": "resource_b618e479737b21695cc0cf8f2e3b2a92be7cc6bc9a997186aa084e46a14c9c51",
-      "relation": "REFERENCES"
-    },
-    {
-      "from_id": "file_8eaf7b66fd4e793f0cd316368ace068b044a4e73647fe9c140d4e59319cb2194",
       "to_id": "resource_b9fd28e0e0b9c3e21f6605b406e4ebec5dcfb006a3050a2191ec9ac70ea1fc68",
       "relation": "REFERENCES"
     },
     {
       "from_id": "file_8eaf7b66fd4e793f0cd316368ace068b044a4e73647fe9c140d4e59319cb2194",
       "to_id": "resource_bb48e1a09d832eca0101bdca4d6ca7f8645292498abde1e88a089ceef44462fa",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_8eaf7b66fd4e793f0cd316368ace068b044a4e73647fe9c140d4e59319cb2194",
+      "to_id": "resource_de7cca51ef4d81b81e59b2b485b8fa64680ed75ea1fe132c0920c74e343e69bc",
       "relation": "REFERENCES"
     },
     {
@@ -3072,6 +3067,11 @@
     },
     {
       "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_06572a96a58dc510037d5efa622f9bec8519bc1beab13c9f251e97e657a9d4ed",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
       "to_id": "file_14b503610576eb5b6679047710afa044d3f0fca93d29cd1b26d1ea3bb428e0af",
       "relation": "REFERENCES"
     },
@@ -3082,7 +3082,17 @@
     },
     {
       "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_1e2cc4305601595e64ba89429a4c2d2675906a0faa7e649be98f1df72d5965a7",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
       "to_id": "file_200b06e6451b0ae17aabf76d04d151b2b212a01c053dfa5570c110f0ca5165ac",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_2b1dbafc9d8f9c6bd0ca4dc3d5f6f9458a485c9c1d202fbd269147afc40beebf",
       "relation": "REFERENCES"
     },
     {
@@ -3092,7 +3102,37 @@
     },
     {
       "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_4bc73ef273cafb19acc0e83431d9fb571dc9b5ca0432192e1868b212b024400c",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
       "to_id": "file_5721368413ed74d5dd5464d3f38074d371764425ee850e0d320bce2f11ed1ba8",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_58ab94a22562e662e62a10f9848f8d990d104f3f29e92280b6c430d27bf20970",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_65f0bc7382bf322330cc570249dc8fa3295cd25fd894e32ec1e2082435773560",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_6a1a2e7f4999f3e43a825918e788bf87d33067d8b0dea34f97a49e70d3bad71c",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_6a1ce5ff88bf6d0d50baa2f39401cd9c11af774729b08db6e2581ac35acf0175",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_834a47b239680547ae097df8e4b9c023799f277d10dfedc0562610e4d1dd571b",
       "relation": "REFERENCES"
     },
     {
@@ -3107,7 +3147,37 @@
     },
     {
       "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_9c75a10d28881a692a599a4695f49ffdcb7ba43740094e915e6b1f5dea23a486",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_9fdd0c764bf786932927b1cb1fea6328487f5fdbb6b1593068f37bb1d59c9230",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_ac3e7eace68c4824134d9a122c676339360ed43dbf051b1a01648483d6a5d8c8",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_c1a4abac177787b7f3a0933a6e2af6f8f9076a6ed665c18c1ffaec02633fa95c",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
       "to_id": "file_c693279643b8cd5d248172d9c22cb7cf4ed163a3c98c8a3f69c2717edd3eacb7",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_c8178ab71712fc5f25e1feec5f1095631b585fb9a6f9f0f8844cbe06332f8d9a",
       "relation": "REFERENCES"
     },
     {
@@ -3127,7 +3197,77 @@
     },
     {
       "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_f0d213f9fcc4ad21195db8c1c8ac131f7d619f6b952bc230f07d609e2b15af05",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_f35cca4e2cc3c4499b591b770158557c968246552b5c7793f2d0111f09020084",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_f58540b16fdce631a336dbaecc76340c9d757bf645ea59f154abc62687b7396c",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "file_f6ed156e4bf5c791680662464b94ea5d753f219ee816b385f67870e2c0d7d4c7",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "module_f9d35d43770d39092a663e665e82ae1d84a9e0da3d0d10c407acada6a40cd281",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_1277f695774108141970c9a985af8f3ed329f7b182c2fce37b5e58b8d98f219e",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_22038d34ff3b6182822bb7a13c323d6cbbc6d2d54288e87cf1f3e6817ef9de05",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_298561595abe871824c717c7486e32722b871be9c71f74c322d4fe8982476b5a",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_315801145b3df788393dde39f7989de15bd2168de8b940c31ad5d533ffe7cee8",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_38a5276c6f78472fbd79406fb454d07c99265cc154307df8bc0921f5d4cd51dc",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
       "to_id": "resource_530b1a99939a3ea825ccc9c700c4a5c70d14ecc134e9bb54a0cadc101d3370a9",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_697ec7b7f0fbc574bf072b36a9cd5c85f522666a08c436fd65d3561f607f688c",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_6f1972f0c920c286389b30d30715095a07cf1fb7a5dc7cfd8e782f7dfd5ec053",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_9665962153761d679c67ed91ce2e157f215471146f3622f56ac7655a6684b267",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_b323be3c52c3ef40e62533c83c750f8cb8dfb972064dc185337254f6287db3e3",
       "relation": "REFERENCES"
     },
     {
@@ -3137,7 +3277,12 @@
     },
     {
       "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
-      "to_id": "resource_bb48e1a09d832eca0101bdca4d6ca7f8645292498abde1e88a089ceef44462fa",
+      "to_id": "resource_e5d51b3d0c33ae219609929002154dadf90d4da65d1d8ee665d5cb80cbcde177",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "file_b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5",
+      "to_id": "resource_ed294d5daeef6ba2911da7415356c414f241ea52b72f2c125b44cb2fdf4722dc",
       "relation": "REFERENCES"
     },
     {

@@ -4,7 +4,7 @@
     "resource": "trugs",
     "group": "live_specification",
     "role": "Instruct; specification and four-type overview",
-    "revision": "37bb78c7",
+    "revision": "898666f4",
     "installation": "Read the repository directly; the specification needs no installation.",
     "instructions": "README.md"
   },
@@ -24,6 +24,15 @@
     "role": "Instruct support; graph storage backends",
     "revision": "f363268b",
     "installation": "Python package trugs-store 2.2.0.",
+    "instructions": "README.md"
+  },
+  {
+    "repository": "TRUGS-RUNNER",
+    "resource": "runner",
+    "group": "live_govern",
+    "role": "Govern; runner against a fixed graph",
+    "revision": "ea69abfd21411c2e0ee7e329256a02ff07ef99c5",
+    "installation": "Install trugs-runner 0.1.1 from the Python package index.",
     "instructions": "README.md"
   },
   {

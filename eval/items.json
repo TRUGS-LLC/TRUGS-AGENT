@@ -5,16 +5,16 @@
     "prompt": "Name the four types of TRUGS.",
     "answer": [
       "Describe",
-      "Say",
+      "Instruct",
       "Compute",
       "Govern"
     ],
     "source": {
       "kind": "trugs_readme",
-      "locator": "https://github.com/TRUGS-LLC/TRUGS/blob/37bb78c7/README.md",
+      "locator": "https://github.com/TRUGS-LLC/TRUGS/blob/898666f4/README.md",
       "evidence": [
         "### Describe",
-        "### Say",
+        "### Instruct",
         "### Compute",
         "### Govern"
       ]
