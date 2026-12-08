@@ -74,14 +74,14 @@ this repository's own file index use it. These are the public TRUGS repositories
 | [TRUGS](https://github.com/TRUGS-LLC/TRUGS) | The specification: the graph format, the TRL language and its vocabulary, and the validation rules. | Read it on GitHub; there is nothing to install. |
 | [TRUGS-TOOLS](https://github.com/TRUGS-LLC/TRUGS-TOOLS) | The `trug` command, which validates graphs and compiles TRL into graphs and back. This kit depends on it. | Python package trugs-tools 2.4.0; this kit accepts any version from 2.4.0 up to, but not including, 3. |
 | [TRUGS-AGENT](https://github.com/TRUGS-LLC/TRUGS-AGENT) | This kit. | Python package trugs-agent 2.0.0. |
-| [TRUGS-RUNNER](https://github.com/TRUGS-LLC/TRUGS-RUNNER) | The TRUGS runner. It records and checks an agent's work against a fixed graph that a person writes in advance, setting out the steps, the permissions and the evidence needed to move on. | Python package trugs-runner 0.1.1 from PyPI; its README shows how to run it. |
+| [TRUGS-RUNNER](https://github.com/TRUGS-LLC/TRUGS-RUNNER) | The TRUGS runner. It records and checks an agent's work against a fixed graph that a person writes in advance, setting out the steps, the permissions and the evidence needed to move on. | Python package trugs-runner 0.1.2 from PyPI; its README shows how to run it. |
 | [TRUGS-STORE](https://github.com/TRUGS-LLC/TRUGS-STORE) | Storage backends for TRUGS graphs. | Python package trugs-store 2.2.0. |
 | [TRUGS-WEB](https://github.com/TRUGS-LLC/TRUGS-WEB) | Builds TRUGS graphs from web sources or local folders, so that their contents can be queried. | Python package trugs-web 2.1.0. Mapping a local folder works offline. |
 | [TRUGS-ACCOUNTING-CALCULATOR](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR) | An accounting calculator in which every calculation is a TRUGS graph. It has its own compute vocabulary and compiler. | Build it with a Rust toolchain as its README describes; its Rust dependencies are included in the repository. |
 | [TRUGS-VIEWER](https://github.com/TRUGS-LLC/TRUGS-VIEWER) | A demonstration that opens TRUGS graphs in a browser. It is not in active development. | Open https://trugs-llc.github.io/TRUGS-VIEWER/; nothing to install. |
 | [TRUGS-SITE](https://github.com/TRUGS-LLC/TRUGS-SITE) | The source of the specification website, trugs.ai. | A static site: read `index.html`; there is no build step. |
 
-Two more Instruct repositories, TRUGS-TRL and TRUGS-LAW, are planned, with no date. The [map](map/README.md) folder keeps a version of this list for
+The [map](map/README.md) folder keeps a version of this list for
 agents, written in TRL and also as a [compiled graph](map/published.trug.json). For
 each repository it records its role, how to install it, the source revision this kit
 was checked against, and a link to that repository's own instructions, which stay

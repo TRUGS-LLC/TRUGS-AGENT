@@ -16,8 +16,8 @@
         "path": ".",
         "name": ".",
         "kind": "folder",
-        "size": 273276,
-        "sha256": "1e51c420ccb1015410f69ab0449b1a548a7c2e617ebeb499c072246b8be1eeb3",
+        "size": 273192,
+        "sha256": "af32abcd36600699ff675b89b1bd3aee485573484b17b2df38fa9562ede689ed",
         "unread": [
           {
             "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
@@ -466,8 +466,8 @@
         "path": "README.md",
         "name": "README.md",
         "kind": "md",
-        "size": 22521,
-        "sha256": "019df123a392ace89bda8aef24ee1eb157b4df0e24b11a7c7ddc620bd5606832",
+        "size": 22437,
+        "sha256": "06695c1fe2aa5d8f2a9dfe02a839189758f6ffcede5ac92cb31c1e933df5358a",
         "title": "TRUGS onboarding kit"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
@@ -2099,7 +2099,7 @@
         "name": "map",
         "kind": "folder",
         "size": 23308,
-        "sha256": "eb79eebd6b0da888befe04b9b1d264a14aedf4e346a9337c3e931424a1fbe044"
+        "sha256": "8c70407d8ceb3dfb056b7aa733a6f5f7205db7039044f87eaaf81f9baf5b024c"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
       "contains": [
@@ -2119,7 +2119,7 @@
         "name": "map/README.md",
         "kind": "md",
         "size": 3790,
-        "sha256": "e6c1684a6f7037fb45f1dd1a1a9acd867aa40baff162d4a77d24a1e92612b2dc",
+        "sha256": "fa8985f9ee4c1633d72b62c2f863cf921b1624a66a18a138d3d3f85edcab45a3",
         "title": "Published repository map"
       },
       "parent_id": "module_60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8",
@@ -2165,7 +2165,7 @@
         "name": "map/repositories.json",
         "kind": "json",
         "size": 3268,
-        "sha256": "bff208362ca430a8b99d3d2e4cf512edf2b2c0af96b48dadc5a7324457618778"
+        "sha256": "2a2b93cd05aa85614222d960a88b7b01186f2362eed0ff6c4983f497f1f55be8"
       },
       "parent_id": "module_60be9861750facbfad8758254a2f76c0cfe78d54459a3bc187d49b1401fcd8e8",
       "contains": [],
@@ -2180,7 +2180,7 @@
         "name": "tools",
         "kind": "folder",
         "size": 41665,
-        "sha256": "999398047023900ba215d0572b6a0eba776dc49bef4ab2f19c8dae95609259f2"
+        "sha256": "fb8aa7ec48e06bb92b30218594ce3d7f1b0019b841a7794c68c188b58c52df62"
       },
       "parent_id": "module_cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8",
       "contains": [
@@ -2246,7 +2246,7 @@
         "name": "tools/kit_parts.py",
         "kind": "py",
         "size": 18998,
-        "sha256": "44576b7023c63bd0184c50ca4b19c1db94dc2dbc9a8817938da85630e1e86031"
+        "sha256": "3a286e60cc5b49bf32dafa13816222dee56758aad87c28583696d4b7c89524cc"
       },
       "parent_id": "module_f9d35d43770d39092a663e665e82ae1d84a9e0da3d0d10c407acada6a40cd281",
       "contains": [],

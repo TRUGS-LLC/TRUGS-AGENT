@@ -171,7 +171,7 @@ def maps(root, scratch, write, repositories=None):
     run([sys.executable, str(root / "tools/graph_equiv.py"), str(graph), str(returned)])
     required = {
         "TRUGS": ("898666f4", "live_specification"),
-        "TRUGS-RUNNER": ("ea69abfd21411c2e0ee7e329256a02ff07ef99c5", "live_govern"),
+        "TRUGS-RUNNER": ("2732640418e2989bcf20fc45388590a80155040e", "live_govern"),
         "TRUGS-TOOLS": ("a0a4218f", "live_language_tools"),
         "TRUGS-STORE": ("f363268b", "live_graph_storage"),
         "TRUGS-ACCOUNTING-CALCULATOR": ("b806f115", "live_compute"),
