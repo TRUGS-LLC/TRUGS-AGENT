@@ -31,8 +31,8 @@
     "resource": "runner",
     "group": "live_govern",
     "role": "Govern; runner against a fixed graph",
-    "revision": "ea69abfd21411c2e0ee7e329256a02ff07ef99c5",
-    "installation": "Install trugs-runner 0.1.1 from the Python package index.",
+    "revision": "2732640418e2989bcf20fc45388590a80155040e",
+    "installation": "Install trugs-runner 0.1.2 from the Python package index.",
     "instructions": "README.md"
   },
   {

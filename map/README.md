@@ -10,7 +10,7 @@ The map points to each repository; it does not copy its instructions.
 | [trugs](https://github.com/TRUGS-LLC/TRUGS) | `live_specification`: Instruct; specification and four-type overview | 898666f4 | Read the repository directly; the specification needs no installation. | [README.md](https://github.com/TRUGS-LLC/TRUGS/blob/main/README.md) |
 | [tools](https://github.com/TRUGS-LLC/TRUGS-TOOLS) | `live_language_tools`: Instruct; core language CLI | a0a4218f | Python package trugs-tools 2.4.0 provides trug. | [README.md](https://github.com/TRUGS-LLC/TRUGS-TOOLS/blob/main/README.md) |
 | [store](https://github.com/TRUGS-LLC/TRUGS-STORE) | `live_graph_storage`: Instruct support; graph storage backends | f363268b | Python package trugs-store 2.2.0. | [README.md](https://github.com/TRUGS-LLC/TRUGS-STORE/blob/main/README.md) |
-| [runner](https://github.com/TRUGS-LLC/TRUGS-RUNNER) | `live_govern`: Govern; runner against a fixed graph | ea69abfd21411c2e0ee7e329256a02ff07ef99c5 | Install trugs-runner 0.1.1 from the Python package index. | [README.md](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/main/README.md) |
+| [runner](https://github.com/TRUGS-LLC/TRUGS-RUNNER) | `live_govern`: Govern; runner against a fixed graph | 2732640418e2989bcf20fc45388590a80155040e | Install trugs-runner 0.1.2 from the Python package index. | [README.md](https://github.com/TRUGS-LLC/TRUGS-RUNNER/blob/main/README.md) |
 | [calculator](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR) | `live_compute`: Compute; accounting calculator | b806f115 | Build with the repository README and a Rust toolchain; crates are vendored. | [README.md](https://github.com/TRUGS-LLC/TRUGS-ACCOUNTING-CALCULATOR/blob/main/README.md) |
 | [site](https://github.com/TRUGS-LLC/TRUGS-SITE) | `live_specification_site`: Describe support; static specification website | d2de19cb | Read index.html; no build step or package installation. | [README.md](https://github.com/TRUGS-LLC/TRUGS-SITE/blob/main/README.md) |
 | [web](https://github.com/TRUGS-LLC/TRUGS-WEB) | `live_describe`: Describe; folder and web graphs | 9b6cd1f60e1deaa03073f89c78f1f6d5ae277e28 | Install trugs-web 2.1.0 from the Python package index. Local folder mapping is offline. | [README.md](https://github.com/TRUGS-LLC/TRUGS-WEB/blob/main/README.md) |
@@ -24,5 +24,5 @@ Install the language tools in the entry's stated range; the map records the 2.4.
 source used to check this kit. The viewer opens generated graphs in a browser. For
 a repository with no separate agent instructions, its own README is the entry. The
 Govern runner is [TRUGS-RUNNER](https://github.com/TRUGS-LLC/TRUGS-RUNNER), which
-offers and records actions against a fixed graph; trugs-runner 0.1.1 is on the
+offers and records actions against a fixed graph; trugs-runner 0.1.2 is on the
 [Python package index](https://pypi.org/project/trugs-runner/).
